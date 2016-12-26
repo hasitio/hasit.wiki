@@ -69,3 +69,43 @@ Welcome to the hasit wiki!
     "message" : "Could not find subdomain."
 }
 ``` 
+
+
+***
+
+## **POST**- Create a subdomain with a given name. `hasitdev.online/api/subdomain`
+
+Parameters
+```
+name : string
+```
+
+
+### 200 - Success
+
+```
+{
+  "name": "nick",
+  "yes_protected": false,
+  "no_protected": false,
+  "updated_at": "2016-12-26 06:26:45",
+  "created_at": "2016-12-26 06:26:45",
+  "id": 5,
+  "status": {
+    "is_yes": false,
+    "subdomain_id": 5,
+    "updated_at": "2016-12-26 06:26:45",
+    "created_at": "2016-12-26 06:26:45",
+    "id": 5
+  }
+}
+``` 
+
+### 404 - Not Found
+
+```
+{
+    "status" : "false",
+    "message" : "Could not find subdomain."
+}
+``` 
