@@ -1,7 +1,7 @@
 Welcome to the hasit wiki!
 
 
-## GET - Status of the subdomain `<subdomain>.hasitdev.online/api/status`
+## **GET** - Status of the subdomain `<subdomain>.hasitdev.online/api/status`
 
 
 ### 200 - Success
@@ -25,7 +25,7 @@ Welcome to the hasit wiki!
 
 ***
 
-## PUT - Update the status of the subdomain to yes `<subdomain>.hasitdev.online/api/status`
+## **PUT **- Update the status of the subdomain to yes `<subdomain>.hasitdev.online/api/status`
 
 
 ### 200 - Success
@@ -50,7 +50,7 @@ Welcome to the hasit wiki!
 
 ***
 
-## PUT - Update the status of the subdomain to no `<subdomain>.hasitdev.online/api/status`
+## **PUT **- Update the status of the subdomain to no `<subdomain>.hasitdev.online/api/status`
 
 
 ### 200 - Success
