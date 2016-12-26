@@ -101,11 +101,20 @@ name : string
 }
 ``` 
 
-### 400 - Not Found
+### 400 - Bad Request
 
 ```
 {
     "status" : "false",
     "message" : "Did not provide a valid name for the subdomain."
+}
+``` 
+
+### 400 - Bad Request
+
+```
+{
+    "status" : "false",
+    "message" : "Subdomain already exists."
 }
 ``` 
