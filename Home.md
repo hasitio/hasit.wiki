@@ -3,10 +3,10 @@ Welcome to the hasit wiki!
 
 ## GET - Status of the subdomain
 
-<subdomain>.hasitdev.online/api/status
+`<subdomain>.hasitdev.online/api/status`
 
 ### 200 - Success
-          body
+
 ```
 {
     "status" : "yes/no"
