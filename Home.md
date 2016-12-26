@@ -20,6 +20,8 @@ Welcome to the hasit wiki!
     "message" : "Could not find subdomain."
 }
 ``` 
+  
+  
 
 ## PUT - Update the status of the subdomain to yes `<subdomain>.hasitdev.online/api/status`
 
@@ -40,6 +42,9 @@ Welcome to the hasit wiki!
     "message" : "Could not find subdomain."
 }
 ``` 
+
+  
+  
 
 ## PUT - Update the status of the subdomain to no `<subdomain>.hasitdev.online/api/status`
 
