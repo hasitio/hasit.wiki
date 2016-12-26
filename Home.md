@@ -12,7 +12,7 @@ Welcome to the hasit wiki!
 }
 ``` 
 
-### 404 - If sub-domain doesn't exist.
+### 404 - Not Found
 
 ```
 {
