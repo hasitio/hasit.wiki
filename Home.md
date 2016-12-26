@@ -101,11 +101,11 @@ name : string
 }
 ``` 
 
-### 404 - Not Found
+### 400 - Not Found
 
 ```
 {
     "status" : "false",
-    "message" : "Could not find subdomain."
+    "message" : "Did not provide a valid name for the subdomain."
 }
 ``` 
