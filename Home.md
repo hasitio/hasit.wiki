@@ -1,5 +1,7 @@
 Welcome to the hasit wiki!
 
+If your preferred response type is JSON, please pass a header with your request "Accept application/json".
+
 
 ## **GET** - Status of the subdomain `<subdomain>.hasitdev.online/api/status`
 
